@@ -9,16 +9,9 @@ Host github.com
     IdentityFile ~/dotfiles/ssh/github-personal.pub
     IdentitiesOnly yes
 
-# Work Bitbucket account (alp.tuna@hubx.co)
-Host bitbucket.org
-    HostName bitbucket.org
-    User git
-    IdentityFile ~/dotfiles/ssh/bitbucket-work.pub
-    IdentitiesOnly yes
-
-# Work GitHub account (alp.tuna@hubx.co)
-Host github-work
-    HostName github.com
-    User git
-    IdentityFile ~/dotfiles/ssh/github-work.pub
+# Hetzner VPS (Ubuntu, root only). Key lives in the Bitwarden agent.
+Host hetzner
+    HostName 5.222.45.86
+    User root
+    IdentityFile ~/dotfiles/ssh/hetzner.pub
     IdentitiesOnly yes

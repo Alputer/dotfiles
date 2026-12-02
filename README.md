@@ -54,10 +54,10 @@ doesn't have a host-based key selector.
 
 ### Checking SSH connections
 
-Run the checks for Bitbucket, work GitHub, and personal GitHub:
+Run the checks for personal GitHub and the Hetzner box:
 
 ```bash
-ssh -T git@bitbucket.org; ssh -T git@github-work; ssh -T git@github.com
+ssh -T git@github.com; ssh hetzner 'hostname; whoami'
 ```
 
 ## 4. Switch the checkout to SSH
@@ -69,7 +69,7 @@ and `pull` use the agent and no credentials are stored on disk.
 ```bash
 echo "$SSH_AUTH_SOCK"       # must be ~/.bitwarden-ssh-agent.sock, not the system agent
 ssh-add -L                 # public keys that agent holds; empty means it is locked
-ssh -vT git@github-personal # greets you by username, exit code 1 on success
+ssh -vT git@github.com      # greets you by username, exit code 1 on success
 ```
 
 Then clone:

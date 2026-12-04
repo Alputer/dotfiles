@@ -9,9 +9,18 @@ Host github.com
     IdentityFile ~/dotfiles/ssh/github-personal.pub
     IdentitiesOnly yes
 
-# Hetzner VPS (Ubuntu, root only). Key lives in the Bitwarden agent.
-Host hetzner
-    HostName 5.222.45.86
-    User root
+# Hetzner VPS running the backend (Ubuntu). Root login is disabled; log in as deploy. Key lives in the Bitwarden agent.
+# Reached over the tailnet; public SSH is firewalled off. Public IPv4: 5.222.45.86.
+Host hetzner-server
+    HostName hetzner-server.tail99841d.ts.net
+    User deploy
+    IdentityFile ~/dotfiles/ssh/hetzner.pub
+    IdentitiesOnly yes
+
+# Hetzner VPS running LiveKit (Ubuntu, CPX22). Root login is disabled; log in as deploy. Key lives in the Bitwarden agent.
+# Reached over the tailnet; public SSH is firewalled off. Public IPv4: 5.222.44.111.
+Host hetzner-livekit
+    HostName hetzner-livekit.tail99841d.ts.net
+    User deploy
     IdentityFile ~/dotfiles/ssh/hetzner.pub
     IdentitiesOnly yes

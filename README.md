@@ -54,10 +54,10 @@ doesn't have a host-based key selector.
 
 ### Checking SSH connections
 
-Run the checks for personal GitHub and the Hetzner box:
+Run the checks for personal GitHub and the Hetzner boxes:
 
 ```bash
-ssh -T git@github.com; ssh hetzner 'hostname; whoami'
+ssh -T git@github.com; ssh hetzner-server 'hostname; whoami'; ssh hetzner-livekit 'hostname; whoami'
 ```
 
 ## 4. Switch the checkout to SSH

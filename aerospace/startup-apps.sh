@@ -24,6 +24,8 @@ move_app_to_workspace() {
 
 move_app_to_workspace "Brave Browser" "com.brave.Browser" "1"
 move_app_to_workspace "Slack" "com.tinyspeck.slackmacgap" "2"
+# Ships inside Xcode.app; LaunchServices knows it as "DeviceHub"
+move_app_to_workspace "DeviceHub" "com.apple.dt.Devices" "2"
 move_app_to_workspace "Notion" "notion.id" "3"
 move_app_to_workspace "Shottr" "cc.ffitch.shottr" "4"
 move_app_to_workspace "Maccy" "org.p0deje.Maccy" "4"
